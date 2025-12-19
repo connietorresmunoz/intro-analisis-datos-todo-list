@@ -71,7 +71,8 @@ Pantalla de acceso
 
 Lista de tareas
 
-<img width="846" height="447" alt="Screenshot_20" src="https://github.com/user-attachments/assets/dde73056-d58a-473f-824c-22a05a289dde" />
+<img width="153" height="340" alt="todolist" src="https://github.com/user-attachments/assets/2a6d4131-54c1-4a92-8b62-832e3d63cb4c" />
+
 
 *Interfaz principal con lista de tareas*
 
